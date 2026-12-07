@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONO - finance tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">
+            <div class="brand-icon">M</div>
+            <span>mono<span class="brand-dot">.</span></span>
+        </div>
+
+        <div class="menu-label">WORKSPACE</div>
+
+        <nav>
+            <a href="#" class="nav-item active">
+                <span>◫</span> Overview
+            </a>
+            <a href="#transactions" class="nav-item">
+                <span>↗</span> Transactions
+            </a>
+            <a href="#analytics" class="nav-item">
+                <span>◷</span> Analytics
+            </a>
+            <a href="#budget" class="nav-item">
+                <span>◎</span> Budgets
+            </a>
+        </nav>
+
+        <div class="menu-label second-label">PREFERENCES</div>
+
+        <nav>
+            <a href="#settings" class="nav-item">
+                <span>⚙</span> Settings
+            </a>
+            <a href="#help" class="nav-item">
+                <span>?</span> Help Center
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">A</div>
+                <div>
+                    <strong>Your Name</strong>
+                    <small>Personal Account</small>
+                </div>
+                <span class="more">•••</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <p class="greeting">MONDAY · DECEMBER 2026</p>
+                <h1>Good morning, Abhinav <span>✦</span></h1>
+            </div>
+
+             <div class="top-actions">
+                <button class="icon-btn">⌕</button>
+                <button class="icon-btn">♧</button>
+                <div class="avatar top-avatar">A</div>
+            </div>
+        </header>
+
+         <section class="welcome-card">
+            <div class="welcome-content">
+                <span class="welcome-label">YOUR FINANCIAL SNAPSHOT</span>
+                <h2>Make your money<br>work <em>smarter.</em></h2>
+                <p>Every small expense tells a story.<br>Let's make yours count.</p>
+                <a href="#transactions" class="welcome-link">View transactions ↗</a>
+            </div>
+
+             <div class="welcome-art">
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+                <div class="floating-card">
+                    <small>MONTHLY SAVINGS</small>
+                    <h3>₹8,450</h3>
+                    <span>You're doing great!</span>
+                </div>
+                 <div class="floating-star">✳</div>
+            </div>
+        </section>
+
+         <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-heading">
+                    <span>Total Balance</span>
+                    <span class="stat-icon purple">◈</span>
+                </div>
+                <h2>₹42,580</h2>
+                <p class="positive"> 12.5% <span>vs last month</span></p>
+            </div>
+
+               <div class="stat-card">
+                <div class="stat-heading">
+                    <span>Total Income</span>
+                    <span class="stat-icon green"></span>
+                </div>
+                <h2>₹28,000</h2>
+                <p class="positive">8.2% <span>vs last month</span></p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-heading">
+                    <span>Total Expenses</span>
+                    <span class="stat-icon orange"></span>
+                </div>
+                <h2>₹19,550</h2>
+                <p class="negative">↗ 4.8% <span>vs last month</span></p>
+            </div>
+        </section>
+
+          <section class="analytics" id="analytics">
+            <div class="chart-card">
+                <div class="section-header">
+                    <div>
+                        <span class="eyebrow">YOUR FINANCES</span>
+                        <h3>Spending Overview</h3>
+            </div>
+
+               <select>
+                        <option>This week</option>
+                        <option>This month</option>
+                        <option>This year</option>
+                    </select>
+                </div>
+
+
+                <div class="chart-total">
+                    <h2>₹19,550</h2>
+                    <span class="positive">+4.8% </span>
+                </div>
+
+                <div class="chart">
+                    <div class="chart-lines">
+                        <span>₹8k</span>
+                        <span>₹6k</span>
+                        <span>₹4k</span>
+                        <span>₹2k</span>
+                        <span>₹0</span>
+                    </div>
+
+                     <div class="bars">
+                        <div class="bar-group">
+                            <div class="bar" style="height:45%"></div>
+                            <small>Mon</small>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:65%"></div>
+                            <small>Tue</small>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar highlight" style="height:85%"></div>
+                            <small>Wed</small>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:50%"></div>
+                            <small>Thu</small>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:70%"></div>
+                            <small>Fri</small>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:35%"></div>
+                            <small>Sat</small>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar" style="height:55%"></div>
+                            <small>Sun</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="budget-card" id="budget">
+
+                <div class="section-header">
+                    <div>
+                        <span class="eyebrow">MONTHLY LIMIT</span>
+                        <h3>Budget Overview</h3>
+                    </div>
+                    <span class="more">•••</span>
+                </div>
+
+                <div class="budget-circle">
+                    <div class="circle-content">
+                        <strong>68%</strong>
+                        <small>Used so far</small>
+                    </div>
+                </div>
+
+                <div class="budget-info">
+                    <div>
+                        <span class="legend orange-bg"></span>
+                        <span>Spent</span>
+                        <strong>₹19,550</strong>
+                    </div>
+                    <div>
+                        <span class="legend grey-bg"></span>
+                        <span>Remaining</span>
+                        <strong>₹9,450</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="transactions" id="transactions">
+
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">RECENT ACTIVITY</span>
+                    <h3>Recent Transactions</h3>
+                </div>
+
+                <a href="#" class="view-all">View all ↗</a>
+            </div>
+
+            <div class="transaction-list">
+
+                <div class="transaction">
+                    <div class="transaction-icon food">☕</div>
+                    <div class="transaction-name">
+                        <strong>Starbucks Coffee</strong>
+                        <small>Food & Drinks · Today</small>
+                    </div>
+                    <span class="transaction-date">Today</span>
+                    <strong class="amount">-₹350</strong>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-icon shopping">✦</div>
+                    <div class="transaction-name">
+                        <strong>Shopping Store</strong>
+                        <small>Shopping · Yesterday</small>
+                    </div>
+                    <span class="transaction-date">Yesterday</span>
+                    <strong class="amount">-₹1,250</strong>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-icon transport">↗</div>
+                    <div class="transaction-name">
+                        <strong>Uber Ride</strong>
+                        <small>Transport · Dec 02</small>
+                    </div>
+                    <span class="transaction-date">Dec 02</span>
+                    <strong class="amount">-₹180</strong>
+                </div>
+
+                <div class="transaction">
+                    <div class="transaction-icon income">↙</div>
+                    <div class="transaction-name">
+                        <strong>Freelance Payment</strong>
+                        <small>Income · Dec 01</small>
+                    </div>
+                    <span class="transaction-date">Dec 01</span>
+                    <strong class="amount income-amount">+₹5,000</strong>
+                </div>
+
+            </div>
+
+        </section>
+        <footer>
+            <span>© 2026 MONO Finance Studio</span>
+            <span>Made with creativity. ✳</span>
+        </footer>
+
+    </main>
+
+</div>
+        
+    
+</body>
+</html>
